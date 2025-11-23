@@ -1,0 +1,2 @@
+Basic calculator made with HTML, JS, and CSS. I chose to work on this because I wanted to experience coding something simple that I am familiar with to get a better
+idea of what goes into coding an entire project.
